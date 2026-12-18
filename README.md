@@ -17,11 +17,6 @@
 
    ## 🚀 Как запустить (для игроков)
    1. Cкачать [SNAKETURBO](https://github.com/aauubbqq345/SNAKESNAKE/releases/download/game/SnakeTurbo)
-   2. Скачать pygame
+   2. Скачать pygame (sudo dnf install python3-pygame)
    3. Запустить
    4. Python устанавливать нужно!
-
-   ## 🛠️ Для разработчиков
-   ```bash
-   pip install pygame
-   python main.py
