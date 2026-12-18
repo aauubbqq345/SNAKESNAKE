@@ -21,6 +21,6 @@
    3. Запустить
    4. Python устанавливать нужно!
    5. Если не запускается по двойному клику то ввести в терминал команды
-      sudo chmod +x ./SnakeTurbo
-      ./SnakeTurbo
+      1. sudo chmod +x ./SnakeTurbo
+      2. ./SnakeTurbo
 
