@@ -16,9 +16,9 @@
    - `Tab` (в сети) — таблица лидеров хакеров
 
    ## 🚀 Как запустить (для игроков)
-   1. Скачай архив `SnakeTurbo-Windows.zip` или `SnakeTurbo-Linux.tar.gz` из раздела [Releases](https://github.com/ТВОЙ_НИК/SnakeTurbo/releases).
-   2. Распакуй архив.
-   3. Запусти `SnakeTurbo.exe` (Windows) или `./SnakeTurbo` (Linux).
+   1. Cкачать PLAY.sh
+   2. Скачать pygame
+   3. з
    4. Python устанавливать не нужно!
 
    ## 🛠️ Для разработчиков
