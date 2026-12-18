@@ -16,10 +16,10 @@
    - `Tab` (в сети) — таблица лидеров хакеров
 
    ## 🚀 Как запустить (для игроков)
-   1. Cкачать PLAY.sh
+   1. Cкачать [SNAKETURBO](https://github.com/aauubbqq345/SNAKESNAKE/releases/download/game/SnakeTurbo)
    2. Скачать pygame
    3. з
-   4. Python устанавливать не нужно!
+   4. Python устанавливать нужно!
 
    ## 🛠️ Для разработчиков
    ```bash
